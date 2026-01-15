@@ -16,7 +16,7 @@ Project Structure
 Database Creation: The project starts by creating a database named p1_retail_db.
 Table Creation: A table named retail_sales is created to store the sales data. The table structure includes columns for transaction ID, sale date, sale time, customer ID, gender, age, product category, quantity sold, price per unit, cost of goods sold (COGS), and total sale amount.
 CREATE DATABASE p1_retail_db;
-
+```sql
 CREATE TABLE retail_sales
 (
     transactions_id INT PRIMARY KEY,
@@ -31,6 +31,7 @@ CREATE TABLE retail_sales
     cogs FLOAT,
     total_sale FLOAT
 );
+```
 2. Data Exploration & Cleaning
 Record Count: Determine the total number of records in the dataset.
 Customer Count: Find out how many unique customers are in the dataset.
